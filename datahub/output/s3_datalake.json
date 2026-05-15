@@ -1,0 +1,1239 @@
+[
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "dataPlatformInstance",
+    "aspect": {
+        "json": {
+            "platform": "urn:li:dataPlatform:s3",
+            "instance": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728847,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "datasetProperties",
+    "aspect": {
+        "json": {
+            "customProperties": {
+                "schema_inferred_from": "s3://shopsphere-datalake/raw/payments/year=2026/month=09/payments.csv",
+                "number_of_partitions": "1"
+            },
+            "externalUrl": "https://ap-south-1.console.aws.amazon.com/s3/buckets/shopsphere-datalake?prefix=raw/payments",
+            "name": "payments",
+            "description": "",
+            "created": {
+                "time": 1790751404000
+            },
+            "lastModified": {
+                "time": 1790751404000
+            },
+            "tags": []
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728849,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "schemaMetadata",
+    "aspect": {
+        "json": {
+            "schemaName": "payments",
+            "platform": "urn:li:dataPlatform:s3",
+            "version": 0,
+            "created": {
+                "time": 0,
+                "actor": "urn:li:corpuser:unknown"
+            },
+            "lastModified": {
+                "time": 0,
+                "actor": "urn:li:corpuser:unknown"
+            },
+            "hash": "",
+            "platformSchema": {
+                "com.linkedin.schema.OtherSchema": {
+                    "rawSchema": ""
+                }
+            },
+            "fields": [
+                {
+                    "fieldPath": "payment_id",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "order_number",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "customer_id",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "integer",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "gateway",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "method",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "amount_inr",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "number",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "currency",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "status",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "paid_at",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "gateway_fee_inr",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "number",
+                    "recursive": false,
+                    "isPartOfKey": false
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728856,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "operation",
+    "aspect": {
+        "json": {
+            "timestampMillis": 1790751728841,
+            "partitionSpec": {
+                "partition": "FULL_TABLE_SNAPSHOT",
+                "type": "FULL_TABLE"
+            },
+            "operationType": "UPDATE",
+            "lastUpdatedTimestamp": 1790751404000
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728863,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "partitionsSummary",
+    "aspect": {
+        "json": {
+            "minPartition": {
+                "partition": "year=2026/month=09",
+                "createdTime": 1790751404000,
+                "lastModifiedTime": 1790751404000
+            },
+            "maxPartition": {
+                "partition": "year=2026/month=09",
+                "createdTime": 1790751404000,
+                "lastModifiedTime": 1790751404000
+            }
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728865,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+    "changeType": "UPSERT",
+    "aspectName": "containerProperties",
+    "aspect": {
+        "json": {
+            "customProperties": {
+                "platform": "s3",
+                "instance": "datalake",
+                "env": "DEV",
+                "bucket_name": "shopsphere-datalake"
+            },
+            "name": "shopsphere-datalake",
+            "env": "DEV"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728868,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728871,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+    "changeType": "UPSERT",
+    "aspectName": "dataPlatformInstance",
+    "aspect": {
+        "json": {
+            "platform": "urn:li:dataPlatform:s3",
+            "instance": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728872,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+    "changeType": "UPSERT",
+    "aspectName": "subTypes",
+    "aspect": {
+        "json": {
+            "typeNames": [
+                "S3 bucket"
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728874,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+    "changeType": "UPSERT",
+    "aspectName": "browsePathsV2",
+    "aspect": {
+        "json": {
+            "path": [
+                {
+                    "id": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)",
+                    "urn": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728875,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+    "changeType": "UPSERT",
+    "aspectName": "container",
+    "aspect": {
+        "json": {
+            "container": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728876,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+    "changeType": "UPSERT",
+    "aspectName": "containerProperties",
+    "aspect": {
+        "json": {
+            "customProperties": {
+                "platform": "s3",
+                "instance": "datalake",
+                "env": "DEV",
+                "folder_abs_path": "shopsphere-datalake/raw"
+            },
+            "name": "raw",
+            "env": "DEV"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728877,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728879,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+    "changeType": "UPSERT",
+    "aspectName": "dataPlatformInstance",
+    "aspect": {
+        "json": {
+            "platform": "urn:li:dataPlatform:s3",
+            "instance": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728880,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+    "changeType": "UPSERT",
+    "aspectName": "subTypes",
+    "aspect": {
+        "json": {
+            "typeNames": [
+                "Folder"
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728882,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+    "changeType": "UPSERT",
+    "aspectName": "browsePathsV2",
+    "aspect": {
+        "json": {
+            "path": [
+                {
+                    "id": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)",
+                    "urn": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+                },
+                {
+                    "id": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+                    "urn": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728883,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "container",
+    "aspect": {
+        "json": {
+            "container": "urn:li:container:0120198aac763806cf9473c7d48e2804"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728963,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "browsePathsV2",
+    "aspect": {
+        "json": {
+            "path": [
+                {
+                    "id": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)",
+                    "urn": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+                },
+                {
+                    "id": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+                    "urn": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+                },
+                {
+                    "id": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+                    "urn": "urn:li:container:0120198aac763806cf9473c7d48e2804"
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751728964,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "dataPlatformInstance",
+    "aspect": {
+        "json": {
+            "platform": "urn:li:dataPlatform:s3",
+            "instance": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730778,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "datasetProperties",
+    "aspect": {
+        "json": {
+            "customProperties": {
+                "schema_inferred_from": "s3://shopsphere-datalake/raw/shipments/year=2026/month=09/shipments.jsonl",
+                "number_of_partitions": "1"
+            },
+            "externalUrl": "https://ap-south-1.console.aws.amazon.com/s3/buckets/shopsphere-datalake?prefix=raw/shipments",
+            "name": "shipments",
+            "description": "",
+            "created": {
+                "time": 1790751404000
+            },
+            "lastModified": {
+                "time": 1790751404000
+            },
+            "tags": []
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730779,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "schemaMetadata",
+    "aspect": {
+        "json": {
+            "schemaName": "shipments",
+            "platform": "urn:li:dataPlatform:s3",
+            "version": 0,
+            "created": {
+                "time": 0,
+                "actor": "urn:li:corpuser:unknown"
+            },
+            "lastModified": {
+                "time": 0,
+                "actor": "urn:li:corpuser:unknown"
+            },
+            "hash": "",
+            "platformSchema": {
+                "com.linkedin.schema.OtherSchema": {
+                    "rawSchema": ""
+                }
+            },
+            "fields": [
+                {
+                    "fieldPath": "shipment_id",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "order_number",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "carrier",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "awb",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "origin_warehouse_id",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "int",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "status",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "dispatched_at",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "delivered_at",
+                    "nullable": true,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "weight_kg",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "float",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "tracking.ts",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "tracking.event",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "str",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "tracking",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.ArrayType": {}
+                        }
+                    },
+                    "nativeDataType": "list",
+                    "recursive": false,
+                    "isPartOfKey": false
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730784,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "operation",
+    "aspect": {
+        "json": {
+            "timestampMillis": 1790751728961,
+            "partitionSpec": {
+                "partition": "FULL_TABLE_SNAPSHOT",
+                "type": "FULL_TABLE"
+            },
+            "operationType": "UPDATE",
+            "lastUpdatedTimestamp": 1790751404000
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730790,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "partitionsSummary",
+    "aspect": {
+        "json": {
+            "minPartition": {
+                "partition": "year=2026/month=09",
+                "createdTime": 1790751404000,
+                "lastModifiedTime": 1790751404000
+            },
+            "maxPartition": {
+                "partition": "year=2026/month=09",
+                "createdTime": 1790751404000,
+                "lastModifiedTime": 1790751404000
+            }
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730792,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "container",
+    "aspect": {
+        "json": {
+            "container": "urn:li:container:0120198aac763806cf9473c7d48e2804"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730794,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "browsePathsV2",
+    "aspect": {
+        "json": {
+            "path": [
+                {
+                    "id": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)",
+                    "urn": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+                },
+                {
+                    "id": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+                    "urn": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+                },
+                {
+                    "id": "urn:li:container:0120198aac763806cf9473c7d48e2804",
+                    "urn": "urn:li:container:0120198aac763806cf9473c7d48e2804"
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730795,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "dataPlatformInstance",
+    "aspect": {
+        "json": {
+            "platform": "urn:li:dataPlatform:s3",
+            "instance": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730797,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "datasetProperties",
+    "aspect": {
+        "json": {
+            "customProperties": {
+                "schema_inferred_from": "s3://shopsphere-datalake/curated/daily_sales/year=2026/month=09/daily_sales.parquet",
+                "number_of_partitions": "1"
+            },
+            "externalUrl": "https://ap-south-1.console.aws.amazon.com/s3/buckets/shopsphere-datalake?prefix=curated/daily_sales",
+            "name": "daily_sales",
+            "description": "",
+            "created": {
+                "time": 1790751405000
+            },
+            "lastModified": {
+                "time": 1790751405000
+            },
+            "tags": []
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730798,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "schemaMetadata",
+    "aspect": {
+        "json": {
+            "schemaName": "daily_sales",
+            "platform": "urn:li:dataPlatform:s3",
+            "version": 0,
+            "created": {
+                "time": 0,
+                "actor": "urn:li:corpuser:unknown"
+            },
+            "lastModified": {
+                "time": 0,
+                "actor": "urn:li:corpuser:unknown"
+            },
+            "hash": "",
+            "platformSchema": {
+                "com.linkedin.schema.OtherSchema": {
+                    "rawSchema": ""
+                }
+            },
+            "fields": [
+                {
+                    "fieldPath": "sale_date",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.TimeType": {}
+                        }
+                    },
+                    "nativeDataType": "timestamp[ms]",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "category",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.StringType": {}
+                        }
+                    },
+                    "nativeDataType": "large_string",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "orders",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "int64",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "units",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "int64",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "revenue_inr",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "int64",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "cost_inr",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "double",
+                    "recursive": false,
+                    "isPartOfKey": false
+                },
+                {
+                    "fieldPath": "gross_margin_inr",
+                    "nullable": false,
+                    "type": {
+                        "type": {
+                            "com.linkedin.schema.NumberType": {}
+                        }
+                    },
+                    "nativeDataType": "double",
+                    "recursive": false,
+                    "isPartOfKey": false
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730800,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "operation",
+    "aspect": {
+        "json": {
+            "timestampMillis": 1790751730777,
+            "partitionSpec": {
+                "partition": "FULL_TABLE_SNAPSHOT",
+                "type": "FULL_TABLE"
+            },
+            "operationType": "UPDATE",
+            "lastUpdatedTimestamp": 1790751405000
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730805,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "partitionsSummary",
+    "aspect": {
+        "json": {
+            "minPartition": {
+                "partition": "year=2026/month=09",
+                "createdTime": 1790751405000,
+                "lastModifiedTime": 1790751405000
+            },
+            "maxPartition": {
+                "partition": "year=2026/month=09",
+                "createdTime": 1790751405000,
+                "lastModifiedTime": 1790751405000
+            }
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730807,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+    "changeType": "UPSERT",
+    "aspectName": "container",
+    "aspect": {
+        "json": {
+            "container": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730809,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+    "changeType": "UPSERT",
+    "aspectName": "containerProperties",
+    "aspect": {
+        "json": {
+            "customProperties": {
+                "platform": "s3",
+                "instance": "datalake",
+                "env": "DEV",
+                "folder_abs_path": "shopsphere-datalake/curated"
+            },
+            "name": "curated",
+            "env": "DEV"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730810,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730811,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+    "changeType": "UPSERT",
+    "aspectName": "dataPlatformInstance",
+    "aspect": {
+        "json": {
+            "platform": "urn:li:dataPlatform:s3",
+            "instance": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730813,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+    "changeType": "UPSERT",
+    "aspectName": "subTypes",
+    "aspect": {
+        "json": {
+            "typeNames": [
+                "Folder"
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730814,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "container",
+    "entityUrn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+    "changeType": "UPSERT",
+    "aspectName": "browsePathsV2",
+    "aspect": {
+        "json": {
+            "path": [
+                {
+                    "id": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)",
+                    "urn": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+                },
+                {
+                    "id": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+                    "urn": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730815,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "container",
+    "aspect": {
+        "json": {
+            "container": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0"
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730817,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730819,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "browsePathsV2",
+    "aspect": {
+        "json": {
+            "path": [
+                {
+                    "id": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)",
+                    "urn": "urn:li:dataPlatformInstance:(urn:li:dataPlatform:s3,datalake)"
+                },
+                {
+                    "id": "urn:li:container:f58326bfbca23063537cc418247e47b0",
+                    "urn": "urn:li:container:f58326bfbca23063537cc418247e47b0"
+                },
+                {
+                    "id": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0",
+                    "urn": "urn:li:container:1af1eddb7ae53b42ad0862042428aaf0"
+                }
+            ]
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730821,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/payments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730823,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/raw/shipments,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751730824,
+        "runId": "s3-2026_09_30-12_32_03-r2v6xf",
+        "lastRunId": "no-run-id-provided"
+    }
+}
+]

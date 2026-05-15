@@ -1,0 +1,24 @@
+{
+  "roles": {
+    "data_admin": {
+      "description": "Platform data admin: every domain, PII and Confidential clearance.",
+      "domains": ["*"], "pii": true, "confidential": true
+    },
+    "finance_analyst": {
+      "description": "Finance: payments, sales and ERP. Sees Confidential figures, but no customer PII.",
+      "domains": ["finance", "operations"], "pii": false, "confidential": true
+    },
+    "crm_analyst": {
+      "description": "CRM analytics: customers, loyalty, campaigns and digital engagement. PII allowed.",
+      "domains": ["customer", "digital"], "pii": true, "confidential": false
+    },
+    "support_agent": {
+      "description": "Customer support: customers, tickets, orders and shipments. Needs PII to contact customers.",
+      "domains": ["customer", "operations"], "pii": true, "confidential": false
+    },
+    "marketing_intern": {
+      "description": "Intern: digital engagement and CRM, with no PII and no Confidential data.",
+      "domains": ["digital", "customer"], "pii": false, "confidential": false
+    }
+  }
+}

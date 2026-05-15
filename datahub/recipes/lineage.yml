@@ -1,0 +1,16 @@
+# Declares lineage ERP (SQLite) -> Data lake (S3) from datahub/lineage.yml
+source:
+  type: datahub-lineage-file
+  config:
+    file: ./datahub/lineage.yml
+    preserve_upstream: false
+
+sink:
+  type: file
+  config:
+    filename: ./datahub/output/lineage.json
+# sink:
+#   type: datahub-rest
+#   config:
+#     server: http://localhost:8080
+#     token: ${DATAHUB_TOKEN}

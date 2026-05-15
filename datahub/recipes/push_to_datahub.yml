@@ -1,0 +1,13 @@
+# Pushes the metadata files produced by the other recipes (datahub/output/*.json)
+# to a running DataHub (e.g. `datahub docker quickstart`: UI http://localhost:9002, GMS :8080).
+source:
+  type: file
+  config:
+    path: ./datahub/output/
+    file_extension: .json
+
+sink:
+  type: datahub-rest
+  config:
+    server: http://localhost:8080
+    # token: ${DATAHUB_TOKEN}   # needed only if metadata-service auth is enabled

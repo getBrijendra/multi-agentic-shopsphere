@@ -1,0 +1,23 @@
+# CRM (Postgres in Docker on :5433). For prod, change host_port/credentials to RDS.
+source:
+  type: postgres
+  config:
+    host_port: localhost:5433
+    database: crm
+    username: crm_user
+    password: crm_pass
+    env: DEV
+    schema_pattern:
+      allow: ["crm"]
+    include_views: true
+    include_tables: true
+
+sink:
+  type: file
+  config:
+    filename: ./datahub/output/postgres_crm.json
+# sink:
+#   type: datahub-rest
+#   config:
+#     server: http://localhost:8080
+#     token: ${DATAHUB_TOKEN}

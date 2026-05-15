@@ -1,0 +1,21 @@
+# Separate venv from the seeding/DataHub venv: acryl-datahub pins SQLAlchemy 1.4.
+langgraph
+langchain
+langchain-openai
+langchain-qdrant
+qdrant-client
+fastembed
+fastapi
+uvicorn[standard]
+pyjwt[crypto]
+httpx
+pymongo
+psycopg2-binary
+sqlalchemy>=2
+duckdb
+boto3
+pandas
+python-dotenv
+sqlglot
+arcadepy
+langsmith

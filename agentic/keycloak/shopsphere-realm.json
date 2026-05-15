@@ -1,0 +1,152 @@
+{
+  "realm": "shopsphere",
+  "enabled": true,
+  "displayName": "ShopSphere Retail",
+  "accessTokenLifespan": 3600,
+  "sslRequired": "none",
+  "roles": {
+    "realm": [
+      {
+        "name": "data_admin",
+        "description": "Platform data admin"
+      },
+      {
+        "name": "finance_analyst",
+        "description": "Finance analyst"
+      },
+      {
+        "name": "crm_analyst",
+        "description": "CRM analyst"
+      },
+      {
+        "name": "support_agent",
+        "description": "Customer support agent"
+      },
+      {
+        "name": "marketing_intern",
+        "description": "Marketing intern"
+      }
+    ]
+  },
+  "clients": [
+    {
+      "clientId": "shopsphere-chat",
+      "name": "ShopSphere Data Assistant",
+      "enabled": true,
+      "publicClient": true,
+      "directAccessGrantsEnabled": true,
+      "standardFlowEnabled": true,
+      "redirectUris": [
+        "http://localhost:8010/*"
+      ],
+      "webOrigins": [
+        "http://localhost:8010"
+      ],
+      "protocolMappers": [
+        {
+          "name": "audience-shopsphere-chat",
+          "protocol": "openid-connect",
+          "protocolMapper": "oidc-audience-mapper",
+          "consentRequired": false,
+          "config": {
+            "included.client.audience": "shopsphere-chat",
+            "id.token.claim": "false",
+            "access.token.claim": "true"
+          }
+        }
+      ]
+    }
+  ],
+  "users": [
+    {
+      "username": "alice",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Alice",
+      "lastName": "Admin",
+      "email": "alice@shopsphere.example",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Passw0rd!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "data_admin"
+      ]
+    },
+    {
+      "username": "farah",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Farah",
+      "lastName": "Khan",
+      "email": "farah@shopsphere.example",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Passw0rd!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "finance_analyst"
+      ]
+    },
+    {
+      "username": "carlos",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Carlos",
+      "lastName": "Dsouza",
+      "email": "carlos@shopsphere.example",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Passw0rd!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "crm_analyst"
+      ]
+    },
+    {
+      "username": "sam",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Sam",
+      "lastName": "Iyer",
+      "email": "sam@shopsphere.example",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Passw0rd!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "support_agent"
+      ]
+    },
+    {
+      "username": "mia",
+      "enabled": true,
+      "emailVerified": true,
+      "firstName": "Mia",
+      "lastName": "Rao",
+      "email": "mia@shopsphere.example",
+      "credentials": [
+        {
+          "type": "password",
+          "value": "Passw0rd!",
+          "temporary": false
+        }
+      ],
+      "realmRoles": [
+        "marketing_intern"
+      ]
+    }
+  ]
+}

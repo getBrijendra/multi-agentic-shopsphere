@@ -1,0 +1,28 @@
+# Cross-source lineage: the curated S3 Parquet is built from ERP (SQLite) tables.
+version: 1
+lineage:
+  - entity:
+      name: shopsphere-datalake/curated/daily_sales
+      type: dataset
+      env: DEV
+      platform: s3
+      platform_instance: datalake
+    upstream:
+      - entity:
+          name: main.orders
+          type: dataset
+          env: DEV
+          platform: sqlite
+          platform_instance: erp
+      - entity:
+          name: main.order_items
+          type: dataset
+          env: DEV
+          platform: sqlite
+          platform_instance: erp
+      - entity:
+          name: main.products
+          type: dataset
+          env: DEV
+          platform: sqlite
+          platform_instance: erp

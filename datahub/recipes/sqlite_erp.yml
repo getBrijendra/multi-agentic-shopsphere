@@ -1,0 +1,20 @@
+# ERP (SQLite). DataHub has no native SQLite connector -> generic SQLAlchemy source.
+# Run from the shopsphere/ folder:  datahub ingest -c datahub/recipes/sqlite_erp.yml
+source:
+  type: sqlalchemy
+  config:
+    platform: sqlite
+    platform_instance: erp
+    env: DEV
+    connect_uri: "sqlite:///data/erp.db"
+
+sink:
+  type: file
+  config:
+    filename: ./datahub/output/sqlite_erp.json
+# To push to a DataHub server instead:
+# sink:
+#   type: datahub-rest
+#   config:
+#     server: http://localhost:8080
+#     token: ${DATAHUB_TOKEN}

@@ -1,0 +1,45 @@
+# ShopSphere local data sources (Postgres = CRM, MongoDB = Digital/Engagement).
+# SQLite (ERP) is a local file; S3 is mocked by moto_server (see scripts/start_s3.ps1).
+name: shopsphere
+
+services:
+  postgres:
+    image: postgres:16-alpine
+    container_name: shopsphere-postgres
+    environment:
+      POSTGRES_USER: crm_user
+      POSTGRES_PASSWORD: crm_pass
+      POSTGRES_DB: crm
+    ports:
+      - "5433:5432"          # 5433 to avoid clashing with other local Postgres instances
+    volumes:
+      - pg_data:/var/lib/postgresql/data
+    command: ["postgres", "-c", "shared_buffers=64MB", "-c", "max_connections=30"]
+    mem_limit: 256m
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U crm_user -d crm"]
+      interval: 5s
+      timeout: 3s
+      retries: 20
+
+  mongo:
+    image: mongo:7
+    container_name: shopsphere-mongo
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: digital_user
+      MONGO_INITDB_ROOT_PASSWORD: digital_pass
+    ports:
+      - "27017:27017"
+    volumes:
+      - mongo_data:/data/db
+    command: ["mongod", "--wiredTigerCacheSizeGB", "0.25"]
+    mem_limit: 512m
+    healthcheck:
+      test: ["CMD", "mongosh", "--quiet", "--eval", "db.adminCommand('ping').ok"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+
+volumes:
+  pg_data:
+  mongo_data:

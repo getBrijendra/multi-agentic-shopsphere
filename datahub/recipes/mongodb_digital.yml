@@ -1,0 +1,23 @@
+# Digital/Engagement (MongoDB in Docker on :27017). For prod, use the Atlas mongodb+srv URI.
+source:
+  type: mongodb
+  config:
+    connect_uri: "mongodb://localhost:27017"
+    username: digital_user
+    password: digital_pass
+    authMechanism: DEFAULT
+    env: DEV
+    database_pattern:
+      allow: ["digital"]
+    enableSchemaInference: true
+    schemaSamplingSize: 1000
+
+sink:
+  type: file
+  config:
+    filename: ./datahub/output/mongodb_digital.json
+# sink:
+#   type: datahub-rest
+#   config:
+#     server: http://localhost:8080
+#     token: ${DATAHUB_TOKEN}

@@ -1,0 +1,60 @@
+[
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "upstreamLineage",
+    "aspect": {
+        "json": {
+            "upstreams": [
+                {
+                    "auditStamp": {
+                        "time": 1790751813946,
+                        "actor": "urn:li:corpUser:ingestion"
+                    },
+                    "dataset": "urn:li:dataset:(urn:li:dataPlatform:sqlite,erp.main.orders,DEV)",
+                    "type": "TRANSFORMED"
+                },
+                {
+                    "auditStamp": {
+                        "time": 1790751813946,
+                        "actor": "urn:li:corpUser:ingestion"
+                    },
+                    "dataset": "urn:li:dataset:(urn:li:dataPlatform:sqlite,erp.main.order_items,DEV)",
+                    "type": "TRANSFORMED"
+                },
+                {
+                    "auditStamp": {
+                        "time": 1790751813947,
+                        "actor": "urn:li:corpUser:ingestion"
+                    },
+                    "dataset": "urn:li:dataset:(urn:li:dataPlatform:sqlite,erp.main.products,DEV)",
+                    "type": "TRANSFORMED"
+                }
+            ],
+            "fineGrainedLineages": []
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751813948,
+        "runId": "datahub-lineage-file-2026_09_30-12_33_33-9mytkd",
+        "lastRunId": "no-run-id-provided"
+    }
+},
+{
+    "entityType": "dataset",
+    "entityUrn": "urn:li:dataset:(urn:li:dataPlatform:s3,datalake.shopsphere-datalake/curated/daily_sales,DEV)",
+    "changeType": "UPSERT",
+    "aspectName": "status",
+    "aspect": {
+        "json": {
+            "removed": false
+        }
+    },
+    "systemMetadata": {
+        "lastObserved": 1790751813952,
+        "runId": "datahub-lineage-file-2026_09_30-12_33_33-9mytkd",
+        "lastRunId": "no-run-id-provided"
+    }
+}
+]

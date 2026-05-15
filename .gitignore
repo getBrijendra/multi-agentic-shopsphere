@@ -1,0 +1,52 @@
+# ---------- Secrets (keep the *.example files) ----------
+.env
+.env.*
+!.env.example
+!.env.*.example
+*.pem
+*.key
+
+# ---------- Python ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+.ipynb_checkpoints/
+
+# ---------- Runtime state and logs ----------
+*.log
+*.pid
+logs/
+debug.log
+
+# ---------- Generated data (rebuild with seed/seed_all.py) ----------
+shopsphere/data/*.db
+shopsphere/data/*.db-journal
+shopsphere/data/*.db-wal
+shopsphere/data/*.db-shm
+
+# ---------- Generated metadata (rebuild with `datahub ingest`) ----------
+shopsphere/datahub/output/
+
+# ---------- Vector index (rebuild with `python -m app.indexer`) ----------
+qdrant_data/
+.fastembed_cache/
+local_cache/
+
+# ---------- Editors / OS ----------
+.vscode/*
+!.vscode/launch.json
+!.vscode/settings.json
+!.vscode/extensions.json
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini

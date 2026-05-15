@@ -1,0 +1,29 @@
+# Data lake (S3). Locally points at moto_server; for real AWS delete aws_endpoint_url
+# and use real credentials (or an AWS profile / IAM role).
+source:
+  type: s3
+  config:
+    env: DEV
+    platform_instance: datalake
+    aws_config:
+      aws_endpoint_url: http://127.0.0.1:5000
+      aws_access_key_id: testing
+      aws_secret_access_key: testing
+      aws_region: ap-south-1
+    path_specs:
+      # raw/payments/... (csv) and raw/shipments/... (jsonl) -> datasets "payments", "shipments"
+      - include: "s3://shopsphere-datalake/raw/{table}/{partition_key[0]}={partition[0]}/{partition_key[1]}={partition[1]}/*.*"
+      # curated/daily_sales/... (parquet)
+      - include: "s3://shopsphere-datalake/curated/{table}/{partition_key[0]}={partition[0]}/{partition_key[1]}={partition[1]}/*.parquet"
+    profiling:
+      enabled: false
+
+sink:
+  type: file
+  config:
+    filename: ./datahub/output/s3_datalake.json
+# sink:
+#   type: datahub-rest
+#   config:
+#     server: http://localhost:8080
+#     token: ${DATAHUB_TOKEN}

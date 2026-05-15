@@ -1,0 +1,11 @@
+faker
+sqlalchemy>=1.4,<2      # acryl-datahub pins SQLAlchemy 1.4
+psycopg2-binary
+pymongo
+boto3
+moto[server]
+pandas
+pyarrow
+python-dotenv
+reportlab
+acryl-datahub[sqlalchemy,postgres,mongodb,s3]

@@ -1,0 +1,60 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "ShopSphere: API server (debug)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "uvicorn",
+      "args": ["app.server:app", "--port", "8010"],
+      "cwd": "${workspaceFolder}/shopsphere/agentic",
+      "python": "${workspaceFolder}/shopsphere/agentic/.venv/Scripts/python.exe",
+      "envFile": "${workspaceFolder}/shopsphere/agentic/.env",
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ShopSphere: Ask one question",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tests.debug_ask",
+      "args": ["--user", "${input:persona}", "--q", "${input:question}"],
+      "cwd": "${workspaceFolder}/shopsphere/agentic",
+      "python": "${workspaceFolder}/shopsphere/agentic/.venv/Scripts/python.exe",
+      "envFile": "${workspaceFolder}/shopsphere/agentic/.env",
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ShopSphere: Check actions (no LLM)",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tests.check_actions",
+      "args": ["--user", "${input:persona}", "--action", "${input:action}"],
+      "cwd": "${workspaceFolder}/shopsphere/agentic",
+      "python": "${workspaceFolder}/shopsphere/agentic/.venv/Scripts/python.exe",
+      "envFile": "${workspaceFolder}/shopsphere/agentic/.env",
+      "justMyCode": false,
+      "console": "integratedTerminal"
+    },
+    {
+      "name": "ShopSphere: Governance smoke test",
+      "type": "debugpy",
+      "request": "launch",
+      "module": "tests.check_governance",
+      "cwd": "${workspaceFolder}/shopsphere/agentic",
+      "python": "${workspaceFolder}/shopsphere/agentic/.venv/Scripts/python.exe",
+      "envFile": "${workspaceFolder}/shopsphere/agentic/.env",
+      "justMyCode": true,
+      "console": "integratedTerminal"
+    }
+  ],
+  "inputs": [
+    {"id": "persona", "type": "pickString", "description": "Persona",
+     "options": ["alice", "farah", "carlos", "sam", "mia"], "default": "farah"},
+    {"id": "action", "type": "pickString", "description": "External action",
+     "options": ["slack", "sheet", "both"], "default": "slack"},
+    {"id": "question", "type": "promptString", "description": "Question",
+     "default": "Order count by status. Post it to Slack."}
+  ]
+}
